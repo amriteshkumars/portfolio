@@ -1,0 +1,425 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #1e1e1e;
+    font-family: Arial, sans-serif;
+    color: #a0a0a0;
+}
+
+/* Layout */
+.main-container{
+    max-width: 1200px;
+    margin: auto;
+    padding-top: 40px;
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 40px;
+}
+
+/* Sidebar */
+.sidebar{
+    height: 90vh;
+    background-color: #2a2a2a;
+    border: 1px solid #3a3a3a;
+    border-radius: 16px;
+    padding: 25px;
+}
+
+/* Main Content */
+.main-content{
+    background-color: #2a2a2a;
+    border: 1px solid #3a3a3a;
+    border-radius: 16px;
+    padding: 25px;
+    overflow-y: auto;
+}
+
+/* Profile */
+.profile{
+    text-align: center;
+}
+
+.profile img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #3a3a3a;
+}
+
+.profile h2{
+    margin-top: 20px;
+    color: #e0e0e0;
+}
+
+.profile p{
+    margin-top: 10px;
+    display: inline-block;
+    padding: 6px 14px;
+    font-size: 0.8rem;
+    color: #ffbf00;
+    background-color: #1e1e1e;
+    border-radius: 8px;
+}
+
+/* Contact */
+.contact{
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 2px solid #3a3a3a;
+}
+
+.em{
+    font-size: 0.75rem;
+    margin-bottom: 4px;
+}
+
+.value{
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.email, .phone, .location{
+    margin-bottom: 15px;
+}
+
+/* Social */
+.social{
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 2px solid #3a3a3a;
+    display: flex;
+    gap: 15px;
+}
+
+.social img{
+    width: 24px;
+    filter: invert(1);
+    transition: transform 0.3s ease;
+}
+
+.social img:hover{
+    transform: scale(1.2);
+}
+
+/* Navigation */
+#navigation{
+    border-bottom: 2px solid #3a3a3a;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+}
+
+nav{
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #a0a0a0;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a.active{
+    color: #ffbf00;
+}
+
+/* Section */
+.heading{
+    color: #e0e0e0;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.line{
+    width: 60px;
+    height: 5px;
+    background-color: #ffbf00;
+    margin-bottom: 15px;
+}
+
+.content{
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Skills Grid */
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 30px;
+}
+
+.item{
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #3a3a3a;
+    background-color: #1e1e1e;
+    text-align: center;
+    margin-top: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.item img{
+    width: 48px;
+    height: 48px;
+    filter: invert(75%) sepia(1000%) hue-rotate(350deg)
+            brightness(110%) contrast(101%);
+}
+
+.item h3{
+    font-size: 1rem;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.item:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.4);
+}
+
+
+/* Education */
+#education{
+    margin-top: 30px;
+}
+
+.edtech{
+    position: relative;
+    margin-left: 30px;
+}
+
+/* Vertical line (only one time) */
+.edtech::before{
+    content: "";
+    position: absolute;
+    left: -21px;
+    top: 5px;
+    bottom: 5px;
+    width: 2px;
+    background-color: #3a3a3a;
+}
+
+.edfirst{
+    margin-bottom: 35px;
+    position: relative;
+}
+
+/* Year */
+.year{
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+/* Degree */
+.degree{
+    color: #e0e0e0;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+/* College */
+.college{
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+/* Focus text */
+.focus{
+    font-size: 0.85rem;
+    color: #a0a0a0;
+}
+
+/* Yellow dot */
+.goal{
+    height: 14px;
+    width: 14px;
+    border: 3px solid #ffbf00;
+    border-radius: 50%;
+    position: absolute;
+    left: -29px;
+    top: 6px;
+    background-color: #1e1e1e;
+}
+
+
+/* Portfolio */
+.project-container{
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.project{
+    background-color: #1e1e1e;
+    border-radius: 12px;
+    border: 1px solid #3a3a3a;
+    overflow: hidden;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.project:hover{
+    transform: translateY(-10px);
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+}
+
+.project img{
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.card{
+    padding: 20px;
+}
+
+.card h3{
+    color: #e0e0e0;
+    margin-bottom: 10px;
+}
+
+.card p{
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.card span{
+    background-color: rgba(255, 191, 0, 0.1);
+    color: #ffbf00;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 0.75rem;
+    margin-right: 5px;
+}
+/* ===============================
+   Large Screens (≤ 1200px)
+   =============================== */
+@media screen and (max-width: 1200px){
+    .main-container{
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .sidebar{
+        position: static;
+        height: auto;
+        margin-bottom: 30px;
+    }
+
+    nav{
+        justify-content: center;
+    }
+}
+
+/* ===============================
+   Tablets (≤ 992px)
+   =============================== */
+@media screen and (max-width: 992px){
+    .heading{
+        font-size: 1.7rem;
+    }
+
+    .profile img{
+        width: 100px;
+        height: 100px;
+    }
+
+    .project-container{
+        grid-template-columns: 1fr;
+    }
+
+    .grid-container{
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    }
+}
+
+/* ===============================
+   Small Tablets / Large Mobiles (≤ 768px)
+   =============================== */
+@media screen and (max-width: 768px){
+    body{
+        font-size: 14px;
+    }
+
+    nav{
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a{
+        font-size: 0.9rem;
+    }
+
+    .degree{
+        font-size: 1.05rem;
+    }
+
+    .project img{
+        height: 160px;
+    }
+}
+
+/* ===============================
+   Mobile Devices (≤ 576px)
+   =============================== */
+@media screen and (max-width: 576px){
+    .main-content,
+    .sidebar{
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    .profile h2{
+        font-size: 1.2rem;
+    }
+
+    .profile p{
+        font-size: 0.7rem;
+    }
+
+    .social{
+        justify-content: center;
+    }
+
+    .item{
+        padding: 15px;
+    }
+
+    .item h3{
+        font-size: 0.9rem;
+    }
+
+    .goal{
+        left: -26px;
+    }
+}
+
+/* ===============================
+   Extra Small Devices (≤ 400px)
+   =============================== */
+@media screen and (max-width: 400px){
+    .heading{
+        font-size: 1.5rem;
+    }
+
+    .line{
+        width: 40px;
+    }
+
+    .degree{
+        font-size: 1rem;
+    }
+
+    .college{
+        font-size: 0.85rem;
+    }
+}
+
